@@ -1,0 +1,7 @@
+﻿status,split,config,chunk_size,overlap,top_k,n_chunks,model,temperature,max_tokens,n_answerable,n_unanswerable,hit_at_4,mrr_at_4,n_multi,multi_full_at_4,n_retrieval,retrieval_p50_ms,retrieval_p95_ms,n_generated,n_errors,latency_p50_ms,latency_p95_ms,n_invalid_format,n_exact_refusal_unanswerable,answer_accuracy,citation_support_rate,abstention_accuracy
+provisional,dev,vector_500_80,500,80,4,40,,,,8,0,1.0,1.0,0,,8,13.295,15.602,0,0,,,,,,,
+provisional,dev,bm25_500_80,500,80,4,40,,,,8,0,1.0,1.0,0,,8,0.518,1.148,0,0,,,,,,,
+provisional,dev,rrf_500_80,500,80,4,40,,,,8,0,1.0,1.0,0,,8,11.502,12.394,0,0,,,,,,,
+provisional,dev,vector_800_100,800,100,4,36,,,,8,0,1.0,0.9375,0,,8,10.791,11.341,0,0,,,,,,,
+provisional,dev,bm25_800_100,800,100,4,36,,,,8,0,1.0,1.0,0,,8,0.298,0.453,0,0,,,,,,,
+provisional,dev,rrf_800_100,800,100,4,36,,,,8,0,1.0,1.0,0,,8,11.186,12.257,0,0,,,,,,,

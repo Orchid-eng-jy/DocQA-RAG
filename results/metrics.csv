@@ -1,0 +1,7 @@
+﻿status,split,config,chunk_size,overlap,top_k,n_chunks,model,temperature,max_tokens,n_answerable,n_unanswerable,hit_at_4,mrr_at_4,n_multi,multi_full_at_4,n_retrieval,retrieval_p50_ms,retrieval_p95_ms,n_generated,n_errors,latency_p50_ms,latency_p95_ms,n_invalid_format,n_exact_refusal_unanswerable,answer_accuracy,citation_support_rate,abstention_accuracy
+provisional,test,vector_500_80,500,80,4,40,qwen2.5:7b,0,300,25,5,1.0,0.95333,5,0.8,30,21.713,24.281,30,0,374.369,500.879,0,5,,,
+provisional,test,bm25_500_80,500,80,4,40,qwen2.5:7b,0,300,25,5,1.0,0.98,5,0.4,30,0.829,1.665,30,0,350.67,488.949,0,5,,,
+provisional,test,rrf_500_80,500,80,4,40,qwen2.5:7b,0,300,25,5,1.0,0.98,5,0.6,30,22.834,30.705,30,0,354.059,473.526,0,5,,,
+provisional,test,vector_800_100,800,100,4,36,qwen2.5:7b,0,300,25,5,0.96,0.94,5,0.8,30,20.505,24.228,30,0,349.242,612.224,0,5,,,
+provisional,test,bm25_800_100,800,100,4,36,qwen2.5:7b,0,300,25,5,1.0,0.98,5,0.4,30,0.615,1.469,30,0,338.406,499.965,0,5,,,
+provisional,test,rrf_800_100,800,100,4,36,qwen2.5:7b,0,300,25,5,1.0,0.96,5,0.6,30,19.807,23.653,30,0,367.064,545.901,0,5,,,

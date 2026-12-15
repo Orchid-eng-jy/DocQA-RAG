@@ -1,2 +1,15 @@
-.venv/
+.venv*/
 .cache/
+.env*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.streamlit/secrets.toml
+data/*
+!data/sample/
+!data/README.md
+results/feedback*.jsonl
+results/local/
+*.log

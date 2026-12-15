@@ -1,0 +1,14 @@
+# Python 3.10 / 3.11，Linux x86_64 使用 CPU 版 torch
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.8.0+cpu ; sys_platform == "linux" and platform_machine == "x86_64"
+torch==2.8.0 ; sys_platform != "linux" or platform_machine != "x86_64"
+streamlit==1.51.0
+PyMuPDF==1.26.6
+numpy==2.2.6
+sentence-transformers==5.1.2
+transformers==4.57.3
+jieba==0.42.1
+rank-bm25==0.2.2
+openai==2.8.1
+pytest==8.4.2
+setuptools==80.9.0
